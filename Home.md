@@ -8,7 +8,7 @@
 
 | [김종윤(T)](https://github.com/whddbsl)                                                                  | [김재연](https://github.com/getsoss)                                                                | [박소정](https://github.com/sojeong32)                                                                | [심동섭](https://github.com/ShimDongseup)                                                                  |
 | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| ![김종윤의 프로필 사진](https://github.com/user-attachments/assets/efd1f3b5-4112-4f7d-bc81-783a3bef1940) | ![김재연 프로필 사진](https://github.com/user-attachments/assets/7fd7aca2-edb7-44af-b783-138d9a447236) | ![박소정의 프로필 사진](https://github.com/user-attachments/assets/25adaf75-9eec-43a3-a167-6696b1bd45ca) | ![심동섭의 프로필 사진](https://github.com/user-attachments/assets/ee5640bb-20e3-48c9-af77-f93b4161b7ed) |
+| <img src="https://github.com/user-attachments/assets/efd1f3b5-4112-4f7d-bc81-783a3bef1940" width=200 height=200/> | <img src="https://github.com/user-attachments/assets/7fd7aca2-edb7-44af-b783-138d9a447236" width=200 height=200/> | <img src="https://github.com/user-attachments/assets/25adaf75-9eec-43a3-a167-6696b1bd45ca" width=200 height=200/> |<img src="https://github.com/user-attachments/assets/ee5640bb-20e3-48c9-af77-f93b4161b7ed" width=200 height=200/> |
 
 <br>
 
@@ -70,9 +70,9 @@ const menuPrice = 1000;
 - **컴포넌트**
   - 공용 컴포넌트는 components 폴더에 저장합니다.
   - 특정 페이지 전용 컴포넌트는 해당 페이지 폴더에 저장합니다.
-  - 특정 페이지 전용 컴포넌트는 상위에 **_comopnents** 폴더 하위에 생성합니다.
+  - 특정 페이지 전용 컴포넌트는 상위에 **comopnents** 폴더 하위에 생성합니다.
   - components/Button.tsx (공용)
-  - myPage/_components/MyPageComponent.tsx (특정)
+  - myPage/components/MyPageComponent.tsx (특정)
 
 - **상수**
   - 상수는 스네이크 케이스를 활용해 대문자와 _로 선언합니다.
@@ -134,9 +134,20 @@ const Component = ({ children }: Props) => {
   - 타입이 매우 복잡한 경우를 제외하고 any 타입을 사용하지 않습니다.
   - unknown 사용 시 조건문 사용
 
-- **CSS 네이밍**
-  - container > wraper > box 
+- **CSS**
+  - container(컴포넌트 이름 앞에 붙이기) > wrapper > box 순
+  - 네스팅 쓰기 (sass 구조 html 구조와 맞추기)
   - 카멜케이스
+
+```css
+.spotsContainer {
+  .wrapper {
+    .box {
+  
+    }   
+  }
+}
+```
 
 
 
